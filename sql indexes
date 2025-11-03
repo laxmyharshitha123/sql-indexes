@@ -1,0 +1,22 @@
+## INDEXES :- indexes are used to make faster to search,filter,and retrieve data from a table.it can filtered like ids,name,emails etc.
+              it seems like an index in a book.
+              the user cannot shows the index.
+              it helps to make the query faster.Indexes speed up SELECT queries,
+but slow down INSERT, UPDATE, and DELETE,
+because the index must also be updated.
+EXAMPLE : without an index -sql muist check every row
+            with index -sql jumps directly to the roww 
+SYNTAX : create unique index indexname
+    -> on tablename (column1,column2.....);
+UNIQUE INDEX : create unique index indexname
+    -> on tablename (column1,column2.....);
+TYPES : 💡 Types of Indexes:
+
+Type	Description
+
+Single-column index	Created on one column.
+Composite index	Created on multiple columns (e.g., CREATE INDEX idx_name_age ON Students(name, age);).
+Unique index	Ensures all values in the column(s) are unique (like a primary key).
+Clustered index	Changes the way data is physically stored in the table (only one per table).
+Non-clustered index	Keeps a separate structure from the table data (can have many).
+
